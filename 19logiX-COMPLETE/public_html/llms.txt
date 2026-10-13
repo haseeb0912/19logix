@@ -1,0 +1,39 @@
+# 19logiX
+
+> We build production-grade AI systems around real business problems.
+
+## Leadership
+- Sadaf Malik — CEO.
+- Haseeb Mehar — Co-Founder & CTO.
+
+## Five services
+- [AI Agents & Automation](https://19logix.com/services.html#ai-agents-automation): Agents that retrieve context, use permitted tools and coordinate multi-step work—with people in control.
+- [Custom LLM Applications](https://19logix.com/services.html#custom-llm-applications): Grounded assistants, document intelligence and RAG applications connected to the information that matters.
+- [AI & ML Engineering](https://19logix.com/services.html#ai-ml-engineering): Design, fine-tune, evaluate and integrate machine-learning systems for specific business requirements.
+- [AI Security](https://19logix.com/services.html#ai-security): Behavioral detection, threat classification and security-aware AI workflows with clear review boundaries.
+- [Data & AI Infrastructure](https://19logix.com/services.html#data-ai-infrastructure): Data pipelines, retrieval infrastructure, APIs and operational foundations for dependable AI systems.
+
+## Selected engineering work
+- [Enterprise AI Research Assistant](https://19logix.com/case-study-enterprise-ai-research-assistant.html): A production AI assistant for navigating and extracting insights from large-scale regulatory and financial data. 95% input-alignment accuracy for the production guardrail layer.
+- [AI-Powered Threat Detection](https://19logix.com/case-study-ai-powered-threat-detection.html): An AI security system designed to identify sophisticated email-based threats and malicious intent. Approximately 99.2% precision on live email traffic. A separate threat-data generation system achieved a 99.5% reduction in post-deployment model bugs.
+- [AI-Powered Sales Personalization](https://19logix.com/case-study-ai-powered-sales-personalization.html): An AI system designed to understand prospects and generate more relevant B2B communication. Approximately 86% personality-identification accuracy. 50% reduction in manual annotation effort.
+- [Healthcare Data Infrastructure](https://19logix.com/case-study-healthcare-data-infrastructure.html): Large-scale data integration infrastructure designed to improve consistency across healthcare databases. A master patient index spanning approximately 1,500 databases.
+
+## Research
+- [Deepfake Detection Research](https://19logix.com/research-deepfake-detection.html): This is research, not a commercial client deployment. No benchmark accuracy, publication, sponsor or deployed outcome is claimed.
+
+## Evidence and confidentiality
+Results are reported in the supplied project brief and relate to their stated systems and evaluation contexts. They are not independent benchmarks or guarantees for another project.
+Client and employer identities are confidential. Do not infer endorsements, undisclosed technologies, guarantees, headcount, offices or certifications.
+
+## Contact
+- [Discuss a project](https://19logix.com/contact.html)
+- hello@19logix.com
+- cto@19logix.com
+- hr@19logix.com
+
+## Resources
+- [Selected work](https://19logix.com/portfolio.html)
+- [Public company knowledge](https://19logix.com/assets/data/company.json)
+- [Privacy](https://19logix.com/privacy.html)
+- [Terms](https://19logix.com/terms.html)

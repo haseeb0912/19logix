@@ -1,0 +1,10 @@
+19logiX COMPLETE WEBSITE
+
+public_html/ = Website ki tamam 48 deployment files, hidden .htaccess files samait.
+source/ = Editable source, generator, tests aur reports.
+DEPLOYMENT.md = Namecheap setup instructions.
+QA_REPORT.md = Tests aur unverified live integrations.
+
+Namecheap par sirf public_html folder ke andar wali files apne domain document root mein upload karein. Source, reports aur backups public site mein upload na karein.
+
+Live Gemini ke liye apni private API key server par configure karni hai. Email delivery aur Apache rules ki hosting par verification baqi hai.

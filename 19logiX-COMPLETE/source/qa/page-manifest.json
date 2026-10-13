@@ -1,0 +1,92 @@
+{
+  "index.html": {
+    "title": "19logiX \u2014 AI Engineering & Software Systems",
+    "description": "We build production-grade AI systems around real business problems. Explore AI agents, LLM applications, machine learning, AI security and data infrastructure.",
+    "url": "https://19logix.com/",
+    "indexable": true
+  },
+  "about.html": {
+    "title": "About 19logiX \u2014 Company & Leadership",
+    "description": "Meet 19logiX, led by CEO Sadaf Malik and Co-Founder & CTO Haseeb Mehar. Explore our approach to practical AI engineering.",
+    "url": "https://19logix.com/about.html",
+    "indexable": true
+  },
+  "services.html": {
+    "title": "AI Engineering Services \u2014 19logiX",
+    "description": "Five services: AI Agents & Automation, Custom LLM Applications, AI & ML Engineering, AI Security, and Data & AI Infrastructure.",
+    "url": "https://19logix.com/services.html",
+    "indexable": true
+  },
+  "portfolio.html": {
+    "title": "Selected AI Engineering Work \u2014 19logiX",
+    "description": "Explore four engineering case studies in enterprise AI, threat detection, sales personalization and healthcare data, plus separate deepfake research.",
+    "url": "https://19logix.com/portfolio.html",
+    "indexable": true
+  },
+  "case-study-enterprise-ai-research-assistant.html": {
+    "title": "Enterprise AI Research Assistant \u2014 19logiX Case Study",
+    "description": "A production AI assistant for navigating and extracting insights from large-scale regulatory and financial data. Explore the approach, documented capabilities and qualified results.",
+    "url": "https://19logix.com/case-study-enterprise-ai-research-assistant.html",
+    "indexable": true
+  },
+  "case-study-ai-powered-threat-detection.html": {
+    "title": "AI-Powered Threat Detection \u2014 19logiX Case Study",
+    "description": "An AI security system designed to identify sophisticated email-based threats and malicious intent. Explore the approach, documented capabilities and qualified results.",
+    "url": "https://19logix.com/case-study-ai-powered-threat-detection.html",
+    "indexable": true
+  },
+  "case-study-ai-powered-sales-personalization.html": {
+    "title": "AI-Powered Sales Personalization \u2014 19logiX Case Study",
+    "description": "An AI system designed to understand prospects and generate more relevant B2B communication. Explore the approach, documented capabilities and qualified results.",
+    "url": "https://19logix.com/case-study-ai-powered-sales-personalization.html",
+    "indexable": true
+  },
+  "case-study-healthcare-data-infrastructure.html": {
+    "title": "Healthcare Data Infrastructure \u2014 19logiX Case Study",
+    "description": "Large-scale data integration infrastructure designed to improve consistency across healthcare databases. Explore the approach, documented capabilities and qualified results.",
+    "url": "https://19logix.com/case-study-healthcare-data-infrastructure.html",
+    "indexable": true
+  },
+  "research-deepfake-detection.html": {
+    "title": "Deepfake Detection Research \u2014 19logiX",
+    "description": "Research into deepfake generation and detection using GANs, visual and temporal approaches, MesoNet and PyTorch. Clearly separated from client deployments.",
+    "url": "https://19logix.com/research-deepfake-detection.html",
+    "indexable": true
+  },
+  "solutions.html": {
+    "title": "AI Solution Patterns \u2014 19logiX",
+    "description": "Explore practical AI patterns for enterprise knowledge, workflow automation, threat analysis, specialized models and connected data.",
+    "url": "https://19logix.com/solutions.html",
+    "indexable": true
+  },
+  "industries.html": {
+    "title": "Industry Context for AI Engineering \u2014 19logiX",
+    "description": "AI engineering across documented regulatory, financial, cybersecurity, B2B communication and healthcare data use cases.",
+    "url": "https://19logix.com/industries.html",
+    "indexable": true
+  },
+  "contact.html": {
+    "title": "Discuss Your AI Project \u2014 19logiX",
+    "description": "Talk to 19logiX about an AI product, automation workflow, LLM application, specialized model or data integration project.",
+    "url": "https://19logix.com/contact.html",
+    "indexable": true
+  },
+  "privacy.html": {
+    "title": "Privacy Policy \u2014 19logiX",
+    "description": "Read the privacy policy for the 19logiX website, contact form and AI assistant.",
+    "url": "https://19logix.com/privacy.html",
+    "indexable": true
+  },
+  "terms.html": {
+    "title": "Terms of Use \u2014 19logiX",
+    "description": "Read the terms of use for the 19logiX website, contact form and AI assistant.",
+    "url": "https://19logix.com/terms.html",
+    "indexable": true
+  },
+  "404.html": {
+    "title": "Page Not Found \u2014 19logiX",
+    "description": "The requested page could not be found. Return to the 19logiX homepage or explore our AI engineering work.",
+    "url": "https://19logix.com/404.html",
+    "indexable": false
+  }
+}

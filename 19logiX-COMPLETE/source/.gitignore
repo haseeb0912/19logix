@@ -1,0 +1,13 @@
+node_modules/
+tools/lab/
+tools/axe.min.js
+**/__pycache__/
+qa/*-tmp/
+qa/tmp/
+qa/npm-cache/
+qa/mail-capture/
+qa/*.log
+qa/*.pid
+rollback/
+public/api/gemini-secret.php
+.env

@@ -1,0 +1,440 @@
+{
+  "organization": {
+    "name": "19logiX",
+    "url": "https://19logix.com",
+    "email": "hello@19logix.com",
+    "technical_email": "cto@19logix.com",
+    "careers_email": "hr@19logix.com",
+    "phone": "+92 342 6284624",
+    "phone_href": "+923426284624",
+    "whatsapp": "https://wa.me/923426284624",
+    "positioning": "We build production-grade AI systems around real business problems.",
+    "leadership": [
+      {
+        "name": "Sadaf Malik",
+        "role": "CEO",
+        "id": "sadaf-malik",
+        "description": "Company direction and client partnerships."
+      },
+      {
+        "name": "Haseeb Mehar",
+        "role": "Co-Founder & CTO",
+        "id": "haseeb-mehar",
+        "description": "Engineering direction and technology delivery.",
+        "image": "assets/images/haseeb-mehar.webp",
+        "sameAs": "https://www.linkedin.com/in/muhammad-haseeb-889a52265/"
+      }
+    ],
+    "evidence_note": "Results are reported in the supplied project brief and relate to their stated systems and evaluation contexts. They are not independent benchmarks or guarantees for another project."
+  },
+  "services": [
+    {
+      "id": "ai-agents-automation",
+      "name": "AI Agents & Automation",
+      "short": "Give your workflows a capable next step.",
+      "summary": "Agents that retrieve context, use permitted tools and coordinate multi-step work—with people in control.",
+      "problem": "Useful automation has to work across the systems, permissions and exceptions your business already has. We start with the workflow, not an agent demo.",
+      "deliverables": [
+        "Workflow and permission mapping",
+        "Agent and tool orchestration",
+        "Human approval and exception paths",
+        "Integration, evaluation and monitoring"
+      ],
+      "workflow": [
+        "Understand the task",
+        "Retrieve context",
+        "Use approved tools",
+        "Review the result"
+      ],
+      "case": "enterprise-ai-research-assistant",
+      "faq": [
+        "Will an agent act without approval?",
+        "Approval boundaries are designed around the task. Sensitive actions can require a person to review and confirm them before execution."
+      ]
+    },
+    {
+      "id": "custom-llm-applications",
+      "name": "Custom LLM Applications",
+      "short": "Make knowledge useful, not just searchable.",
+      "summary": "Grounded assistants, document intelligence and RAG applications connected to the information that matters.",
+      "problem": "A language model does not automatically understand your business. Relevant retrieval, current sources, access boundaries and useful evaluation make the difference.",
+      "deliverables": [
+        "Knowledge ingestion and retrieval design",
+        "RAG and document intelligence",
+        "Source-aware answer experiences",
+        "Evaluation datasets and feedback loops"
+      ],
+      "workflow": [
+        "Connect knowledge",
+        "Retrieve evidence",
+        "Generate with context",
+        "Evaluate answers"
+      ],
+      "case": "enterprise-ai-research-assistant",
+      "faq": [
+        "How do you evaluate a RAG system?",
+        "We assess retrieval relevance, answer grounding and task completion against representative questions. The evaluation criteria depend on the use case and data."
+      ]
+    },
+    {
+      "id": "ai-ml-engineering",
+      "name": "AI & ML Engineering",
+      "short": "Models built around a measurable task.",
+      "summary": "Design, fine-tune, evaluate and integrate machine-learning systems for specific business requirements.",
+      "problem": "A promising model score is only part of the work. Data quality, class imbalance, operating thresholds and changing real-world inputs determine whether a model is useful.",
+      "deliverables": [
+        "Task definition and data assessment",
+        "Model selection and fine-tuning",
+        "Precision, recall and error analysis",
+        "Deployment and monitoring integration"
+      ],
+      "workflow": [
+        "Define the task",
+        "Prepare data",
+        "Train and evaluate",
+        "Integrate and monitor"
+      ],
+      "case": "ai-powered-sales-personalization",
+      "faq": [
+        "Do all projects need a custom model?",
+        "No. We assess existing models and simpler approaches first. Fine-tuning or custom training should solve a demonstrated requirement."
+      ]
+    },
+    {
+      "id": "ai-security",
+      "name": "AI Security",
+      "short": "Find the signal inside complex threats.",
+      "summary": "Behavioral detection, threat classification and security-aware AI workflows with clear review boundaries.",
+      "problem": "Threats can depend on intent, context and the history of a conversation. AI-assisted analysis can complement established controls, with false positives and operational risk considered explicitly.",
+      "deliverables": [
+        "Threat and behavioral classification",
+        "Email and BEC analysis workflows",
+        "Model safeguards and evaluation",
+        "Analyst review and system integration"
+      ],
+      "workflow": [
+        "Collect permitted signals",
+        "Analyze context",
+        "Classify risk",
+        "Route for review"
+      ],
+      "case": "ai-powered-threat-detection",
+      "faq": [
+        "Does AI replace a security team?",
+        "No. These systems support existing controls and analyst workflows. No model can guarantee complete threat detection or protection."
+      ]
+    },
+    {
+      "id": "data-ai-infrastructure",
+      "name": "Data & AI Infrastructure",
+      "short": "Reliable intelligence starts underneath.",
+      "summary": "Data pipelines, retrieval infrastructure, APIs and operational foundations for dependable AI systems.",
+      "problem": "Fragmented records and inconsistent schemas can undermine an otherwise well-designed application. We connect and structure information so downstream systems can use it consistently.",
+      "deliverables": [
+        "Ingestion, ETL and normalization",
+        "Data stores and retrieval indexes",
+        "API and system integration",
+        "Orchestration and observability"
+      ],
+      "workflow": [
+        "Ingest sources",
+        "Normalize records",
+        "Index and connect",
+        "Monitor quality"
+      ],
+      "case": "healthcare-data-infrastructure",
+      "faq": [
+        "Can you work with existing systems?",
+        "Yes. Discovery maps current data sources, interfaces and operating constraints so the integration plan fits the environment."
+      ]
+    }
+  ],
+  "case_studies": [
+    {
+      "id": "enterprise-ai-research-assistant",
+      "name": "Enterprise AI Research Assistant",
+      "category": "Agentic AI · RAG · Multi-Agent Systems · MCP",
+      "tone": "mint",
+      "label": "Knowledge, connected.",
+      "summary": "A production AI assistant for navigating and extracting insights from large-scale regulatory and financial data.",
+      "problem": "Professionals working with regulatory and financial information need more than another search box. Relevant evidence can be spread across documents and changing sources, while the question itself may require several different kinds of analysis.",
+      "solution": "The documented system combines retrieval-augmented generation with hierarchical agent orchestration. A manager coordinates specialized agents and retrieval tools, while a contextual guardrail layer helps align incoming questions with the intended task.",
+      "capabilities": [
+        "RAG-based knowledge retrieval",
+        "Hierarchical multi-agent architecture",
+        "Manager and specialized agents",
+        "Real-time data retrieval through MCP",
+        "Contextual guardrails",
+        "Intelligent search suggestions",
+        "Follow-up question generation",
+        "Automated document summarization"
+      ],
+      "flow": [
+        "Professional query",
+        "Contextual guardrails",
+        "Manager + specialist agents",
+        "RAG + MCP retrieval",
+        "Grounded synthesis"
+      ],
+      "considerations": [
+        [
+          "Retrieval before fluency",
+          "The relevant evidence needs to be available before an answer is composed. For a similar build, access boundaries, source freshness and retrieval evaluation should be explicit design decisions."
+        ],
+        [
+          "Tools with clear boundaries",
+          "MCP connects tools and context; it does not remove the need for permissions. A production design should define which tools an agent may use and where human review is necessary."
+        ],
+        [
+          "Evaluate the right layer",
+          "Input alignment and answer quality are different measurements. Guardrail evaluation should be considered alongside, not substituted for, retrieval and response evaluation."
+        ]
+      ],
+      "metrics": [
+        {
+          "value": "95%",
+          "label": "Input-alignment accuracy",
+          "detail": "95% input-alignment accuracy for the production guardrail layer."
+        }
+      ],
+      "metric_note": "This measures the production guardrail layer. It is not a claim of overall answer accuracy, a general LLM benchmark or a hallucination-reduction rate.",
+      "services": [
+        "ai-agents-automation",
+        "custom-llm-applications"
+      ],
+      "use": "A related approach can support internal policy research, document-heavy professional workflows and governed enterprise knowledge assistance."
+    },
+    {
+      "id": "ai-powered-threat-detection",
+      "name": "AI-Powered Threat Detection",
+      "category": "Cybersecurity · NLP · LLM Fine-Tuning",
+      "tone": "ink",
+      "label": "Context reveals intent.",
+      "summary": "An AI security system designed to identify sophisticated email-based threats and malicious intent.",
+      "problem": "A suspicious email is not always identified by an obvious keyword. The relationship between messages, the requested action and the behavior within a reply chain can matter as much as the content of a single message.",
+      "solution": "The documented work combines behavioral threat detection, reply-chain analysis and fine-tuned transformer models in production ML pipelines. A separate semantic threat-data generation system addresses model-development quality.",
+      "capabilities": [
+        "Behavioral threat detection",
+        "Business Email Compromise (BEC) detection",
+        "Email reply-chain analysis",
+        "Fine-tuned transformer models",
+        "Semantic threat-data generation",
+        "Production ML pipelines"
+      ],
+      "flow": [
+        "Email + reply context",
+        "Behavioral analysis",
+        "Transformer classification",
+        "Risk signal",
+        "Analyst workflow"
+      ],
+      "considerations": [
+        [
+          "Precision has a specific meaning",
+          "Precision describes the share of positive detections that are relevant. It does not establish recall, overall accuracy or complete coverage of threats."
+        ],
+        [
+          "A separate data-generation system",
+          "The reported reduction in post-deployment model bugs belongs to the threat-data generation system. It is separate from the live-traffic detection precision."
+        ],
+        [
+          "Keep people in the loop",
+          "For a similar deployment, thresholds, analyst review, data permissions and escalation paths should be designed alongside the model. AI supports security controls; it does not replace them."
+        ]
+      ],
+      "metrics": [
+        {
+          "value": "≈99.2%",
+          "label": "Precision on live email traffic",
+          "detail": "Approximately 99.2% precision on live email traffic."
+        },
+        {
+          "value": "99.5%",
+          "label": "Reduction in post-deployment model bugs",
+          "detail": "A separate threat-data generation system achieved a 99.5% reduction in post-deployment model bugs."
+        }
+      ],
+      "metric_note": "These are two distinct source-reported results. Precision is not recall or accuracy; fewer model bugs does not mean fewer actual cyber incidents.",
+      "services": [
+        "ai-security",
+        "ai-ml-engineering"
+      ],
+      "use": "Similar capabilities can support email-security products, analyst triage and security-aware automation, subject to the operating environment and data permissions."
+    },
+    {
+      "id": "ai-powered-sales-personalization",
+      "name": "AI-Powered Sales Personalization",
+      "category": "Predictive AI · NLP · Generative AI",
+      "tone": "sand",
+      "label": "More context. More relevance.",
+      "summary": "An AI system designed to understand prospects and generate more relevant B2B communication.",
+      "problem": "Generic outreach often misses the context that makes a message useful. Interpreting public text consistently and translating it into relevant communication can involve substantial manual analysis and annotation.",
+      "solution": "The documented system combines personality prediction from public text, behavioral modeling and transformer-based classification with RAG-powered personalization. Generated email content and content-strategy refinement support a more contextual workflow.",
+      "capabilities": [
+        "Personality prediction from public text",
+        "Behavioral modeling",
+        "Transformer-based classification",
+        "RAG-powered personalization",
+        "Automated content strategy refinement",
+        "AI-generated email personalization"
+      ],
+      "flow": [
+        "Permitted public text",
+        "Behavioral modeling",
+        "Context retrieval",
+        "Draft personalization",
+        "Human review"
+      ],
+      "considerations": [
+        [
+          "Predictions are not personal facts",
+          "Personality classification is probabilistic. It should not be presented as a certain psychological assessment or used to make consequential decisions about individuals."
+        ],
+        [
+          "Public context still needs care",
+          "For a similar system, data provenance, purpose limitation and appropriate outreach practices should be reviewed. Public availability alone does not justify every use."
+        ],
+        [
+          "Measure work, not imagined revenue",
+          "The supplied results describe personality identification and annotation effort. They do not establish conversion uplift, revenue or guaranteed campaign outcomes."
+        ]
+      ],
+      "metrics": [
+        {
+          "value": "≈86%",
+          "label": "Personality-identification accuracy",
+          "detail": "Approximately 86% personality-identification accuracy."
+        },
+        {
+          "value": "50%",
+          "label": "Reduction in manual annotation effort",
+          "detail": "50% reduction in manual annotation effort."
+        }
+      ],
+      "metric_note": "The source does not supply a conversion or revenue benchmark. Results relate to the documented tasks, not guaranteed outreach performance.",
+      "services": [
+        "ai-ml-engineering",
+        "custom-llm-applications"
+      ],
+      "use": "A related approach can support human-reviewed B2B communication, content research and contextual drafting with appropriate privacy and outreach controls."
+    },
+    {
+      "id": "healthcare-data-infrastructure",
+      "name": "Healthcare Data Infrastructure",
+      "category": "Data Engineering · ETL · Healthcare",
+      "tone": "blue",
+      "label": "Many sources. A consistent view.",
+      "summary": "Large-scale data integration infrastructure designed to improve consistency across healthcare databases.",
+      "problem": "Healthcare information can be distributed across databases with inconsistent formats and identifiers. Moving records is only one part of the challenge; the information also needs to be normalized and connected consistently.",
+      "solution": "The documented work includes medical-data migration pipelines, ETL infrastructure and normalization, with master patient indexing supporting cross-system data consistency.",
+      "capabilities": [
+        "Medical data migration pipelines",
+        "ETL infrastructure",
+        "Data normalization",
+        "Master patient indexing",
+        "Cross-system data consistency"
+      ],
+      "flow": [
+        "Source databases",
+        "Migration + ETL",
+        "Normalization",
+        "Master patient index",
+        "Consistent records"
+      ],
+      "considerations": [
+        [
+          "Identity is a data problem",
+          "A master patient index links records through an identity layer. Matching rules, ambiguity and review paths need careful consideration in any similar implementation."
+        ],
+        [
+          "Consistency throughout the pipeline",
+          "For a related engagement, source mapping, transformation rules, validation and reconciliation would be important design concerns. These considerations are not undisclosed implementation claims."
+        ],
+        [
+          "Scale is not a clinical outcome",
+          "The database count describes infrastructure scope. It does not establish a number of patients, hospitals or improvements in diagnosis or care."
+        ]
+      ],
+      "metrics": [
+        {
+          "value": "≈1,500",
+          "label": "Databases in the master patient index",
+          "detail": "A master patient index spanning approximately 1,500 databases."
+        }
+      ],
+      "metric_note": "This describes the scope of the master patient index. No patient count, hospital count, clinical outcome or regulatory certification is claimed.",
+      "services": [
+        "data-ai-infrastructure"
+      ],
+      "use": "Similar integration patterns can support data migration, record consistency and interoperability projects after careful assessment of access, security and governance requirements."
+    }
+  ],
+  "research": {
+    "id": "deepfake-detection",
+    "name": "Deepfake Detection Research",
+    "category": "Computer Vision · Generative AI · Deep Learning",
+    "summary": "Research into both the generation and detection of deepfake media.",
+    "areas": [
+      "GAN-based deepfake generation",
+      "SSD Multibox",
+      "VGG-16",
+      "Temporal convolutional networks",
+      "MesoNet",
+      "PyTorch"
+    ],
+    "classification": "Research & Innovation",
+    "note": "This is research, not a commercial client deployment. No benchmark accuracy, publication, sponsor or deployed outcome is claimed."
+  },
+  "process": [
+    {
+      "name": "Discover",
+      "description": "Understand the workflow, data, users, constraints and business objective."
+    },
+    {
+      "name": "Architect",
+      "description": "Design the AI system, data architecture, models, agents and integrations."
+    },
+    {
+      "name": "Build",
+      "description": "Develop the models, RAG pipelines, agents, APIs and supporting infrastructure."
+    },
+    {
+      "name": "Deploy",
+      "description": "Move the solution into a reliable production environment."
+    },
+    {
+      "name": "Optimize",
+      "description": "Measure performance, improve accuracy, reduce costs and refine the system."
+    }
+  ],
+  "faq": [
+    {
+      "question": "What does 19logiX build?",
+      "answer": "We build production-grade AI systems around real business problems: agents, custom LLM applications, specialized machine-learning systems, AI security workflows and the data infrastructure underneath them."
+    },
+    {
+      "question": "What can an AI agent do?",
+      "answer": "An agent can retrieve information, use approved tools and coordinate multiple steps in a workflow. Its permissions, approval boundaries and success criteria should be designed around the business task."
+    },
+    {
+      "question": "How do you evaluate a RAG system?",
+      "answer": "We look at retrieval relevance, grounded responses and task completion using representative questions and source material. Evaluation should reflect the use case, not just how fluent an answer sounds."
+    },
+    {
+      "question": "Can you integrate with our existing systems?",
+      "answer": "Yes. Discovery identifies the available interfaces, data, constraints and security requirements so the architecture can work with the environment you already operate."
+    },
+    {
+      "question": "How do you handle sensitive information?",
+      "answer": "We define data access, information boundaries and review requirements during discovery. Please do not send credentials, patient records or confidential datasets through this public website or its assistant."
+    },
+    {
+      "question": "What happens during discovery?",
+      "answer": "We clarify the business problem, intended users, data sources, integrations and operating constraints. That gives us a basis for proposing scope, evaluation criteria and a delivery plan."
+    },
+    {
+      "question": "What will a project cost?",
+      "answer": "Pricing depends on the scope, data readiness, integrations and delivery requirements. We do not publish a fixed quote before understanding the work."
+    }
+  ]
+}

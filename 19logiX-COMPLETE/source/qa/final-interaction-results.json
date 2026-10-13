@@ -1,0 +1,8 @@
+{
+  "passed": 3,
+  "checks": [
+    "scroll-to-latest returns conversation to bottom",
+    "open brief has zero axe violations",
+    "five rapid consented brief submissions produce one request (mocked; no delivery)"
+  ]
+}

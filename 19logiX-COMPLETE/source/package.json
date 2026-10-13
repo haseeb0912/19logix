@@ -1,0 +1,17 @@
+{
+  "name": "19logix-site-qa",
+  "private": true,
+  "description": "Optional development-only website verification tools",
+  "engines": {"node": ">=22"},
+  "scripts": {
+    "build": "python3 tools/build.py",
+    "check:static": "python3 tools/qa_static.py",
+    "check:browser": "node tools/qa_browser.cjs",
+    "check:resilience": "node tools/qa_resilience.cjs"
+  },
+  "devDependencies": {
+    "axe-core": "4.10.3",
+    "lighthouse": "12.8.2",
+    "playwright": "1.62.1"
+  }
+}

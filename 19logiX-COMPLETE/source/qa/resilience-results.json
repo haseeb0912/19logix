@@ -1,0 +1,13 @@
+{
+  "passed": 8,
+  "checks": [
+    "empty message does not submit",
+    "assistant modal traps forward and reverse keyboard focus",
+    "textarea prevents keyboard input above 4000 characters",
+    "five rapid submissions produce one request",
+    "offline failure preserves conversation and gives recovery notice",
+    "32-second client timeout restores send control (accelerated browser clock)",
+    "separate browser session does not inherit conversation",
+    "mobile navigation keyboard loop and Escape focus return"
+  ]
+}

@@ -1,0 +1,886 @@
+{
+  "pages": [
+    {
+      "file": "index.html",
+      "status": 200,
+      "viewports": [
+        {
+          "width": 320,
+          "scrollWidth": 320,
+          "broken": []
+        },
+        {
+          "width": 360,
+          "scrollWidth": 360,
+          "broken": []
+        },
+        {
+          "width": 375,
+          "scrollWidth": 375,
+          "broken": []
+        },
+        {
+          "width": 390,
+          "scrollWidth": 390,
+          "broken": []
+        },
+        {
+          "width": 430,
+          "scrollWidth": 430,
+          "broken": []
+        },
+        {
+          "width": 768,
+          "scrollWidth": 768,
+          "broken": []
+        },
+        {
+          "width": 1024,
+          "scrollWidth": 1024,
+          "broken": []
+        },
+        {
+          "width": 1280,
+          "scrollWidth": 1280,
+          "broken": []
+        },
+        {
+          "width": 1440,
+          "scrollWidth": 1440,
+          "broken": []
+        },
+        {
+          "width": 1920,
+          "scrollWidth": 1920,
+          "broken": []
+        }
+      ],
+      "axe": []
+    },
+    {
+      "file": "about.html",
+      "status": 200,
+      "viewports": [
+        {
+          "width": 320,
+          "scrollWidth": 320,
+          "broken": []
+        },
+        {
+          "width": 360,
+          "scrollWidth": 360,
+          "broken": []
+        },
+        {
+          "width": 375,
+          "scrollWidth": 375,
+          "broken": []
+        },
+        {
+          "width": 390,
+          "scrollWidth": 390,
+          "broken": []
+        },
+        {
+          "width": 430,
+          "scrollWidth": 430,
+          "broken": []
+        },
+        {
+          "width": 768,
+          "scrollWidth": 768,
+          "broken": []
+        },
+        {
+          "width": 1024,
+          "scrollWidth": 1024,
+          "broken": []
+        },
+        {
+          "width": 1280,
+          "scrollWidth": 1280,
+          "broken": []
+        },
+        {
+          "width": 1440,
+          "scrollWidth": 1440,
+          "broken": []
+        },
+        {
+          "width": 1920,
+          "scrollWidth": 1920,
+          "broken": []
+        }
+      ],
+      "axe": []
+    },
+    {
+      "file": "services.html",
+      "status": 200,
+      "viewports": [
+        {
+          "width": 320,
+          "scrollWidth": 320,
+          "broken": []
+        },
+        {
+          "width": 360,
+          "scrollWidth": 360,
+          "broken": []
+        },
+        {
+          "width": 375,
+          "scrollWidth": 375,
+          "broken": []
+        },
+        {
+          "width": 390,
+          "scrollWidth": 390,
+          "broken": []
+        },
+        {
+          "width": 430,
+          "scrollWidth": 430,
+          "broken": []
+        },
+        {
+          "width": 768,
+          "scrollWidth": 768,
+          "broken": []
+        },
+        {
+          "width": 1024,
+          "scrollWidth": 1024,
+          "broken": []
+        },
+        {
+          "width": 1280,
+          "scrollWidth": 1280,
+          "broken": []
+        },
+        {
+          "width": 1440,
+          "scrollWidth": 1440,
+          "broken": []
+        },
+        {
+          "width": 1920,
+          "scrollWidth": 1920,
+          "broken": []
+        }
+      ],
+      "axe": []
+    },
+    {
+      "file": "portfolio.html",
+      "status": 200,
+      "viewports": [
+        {
+          "width": 320,
+          "scrollWidth": 320,
+          "broken": []
+        },
+        {
+          "width": 360,
+          "scrollWidth": 360,
+          "broken": []
+        },
+        {
+          "width": 375,
+          "scrollWidth": 375,
+          "broken": []
+        },
+        {
+          "width": 390,
+          "scrollWidth": 390,
+          "broken": []
+        },
+        {
+          "width": 430,
+          "scrollWidth": 430,
+          "broken": []
+        },
+        {
+          "width": 768,
+          "scrollWidth": 768,
+          "broken": []
+        },
+        {
+          "width": 1024,
+          "scrollWidth": 1024,
+          "broken": []
+        },
+        {
+          "width": 1280,
+          "scrollWidth": 1280,
+          "broken": []
+        },
+        {
+          "width": 1440,
+          "scrollWidth": 1440,
+          "broken": []
+        },
+        {
+          "width": 1920,
+          "scrollWidth": 1920,
+          "broken": []
+        }
+      ],
+      "axe": []
+    },
+    {
+      "file": "case-study-enterprise-ai-research-assistant.html",
+      "status": 200,
+      "viewports": [
+        {
+          "width": 320,
+          "scrollWidth": 320,
+          "broken": []
+        },
+        {
+          "width": 360,
+          "scrollWidth": 360,
+          "broken": []
+        },
+        {
+          "width": 375,
+          "scrollWidth": 375,
+          "broken": []
+        },
+        {
+          "width": 390,
+          "scrollWidth": 390,
+          "broken": []
+        },
+        {
+          "width": 430,
+          "scrollWidth": 430,
+          "broken": []
+        },
+        {
+          "width": 768,
+          "scrollWidth": 768,
+          "broken": []
+        },
+        {
+          "width": 1024,
+          "scrollWidth": 1024,
+          "broken": []
+        },
+        {
+          "width": 1280,
+          "scrollWidth": 1280,
+          "broken": []
+        },
+        {
+          "width": 1440,
+          "scrollWidth": 1440,
+          "broken": []
+        },
+        {
+          "width": 1920,
+          "scrollWidth": 1920,
+          "broken": []
+        }
+      ],
+      "axe": []
+    },
+    {
+      "file": "case-study-ai-powered-threat-detection.html",
+      "status": 200,
+      "viewports": [
+        {
+          "width": 320,
+          "scrollWidth": 320,
+          "broken": []
+        },
+        {
+          "width": 360,
+          "scrollWidth": 360,
+          "broken": []
+        },
+        {
+          "width": 375,
+          "scrollWidth": 375,
+          "broken": []
+        },
+        {
+          "width": 390,
+          "scrollWidth": 390,
+          "broken": []
+        },
+        {
+          "width": 430,
+          "scrollWidth": 430,
+          "broken": []
+        },
+        {
+          "width": 768,
+          "scrollWidth": 768,
+          "broken": []
+        },
+        {
+          "width": 1024,
+          "scrollWidth": 1024,
+          "broken": []
+        },
+        {
+          "width": 1280,
+          "scrollWidth": 1280,
+          "broken": []
+        },
+        {
+          "width": 1440,
+          "scrollWidth": 1440,
+          "broken": []
+        },
+        {
+          "width": 1920,
+          "scrollWidth": 1920,
+          "broken": []
+        }
+      ],
+      "axe": []
+    },
+    {
+      "file": "case-study-ai-powered-sales-personalization.html",
+      "status": 200,
+      "viewports": [
+        {
+          "width": 320,
+          "scrollWidth": 320,
+          "broken": []
+        },
+        {
+          "width": 360,
+          "scrollWidth": 360,
+          "broken": []
+        },
+        {
+          "width": 375,
+          "scrollWidth": 375,
+          "broken": []
+        },
+        {
+          "width": 390,
+          "scrollWidth": 390,
+          "broken": []
+        },
+        {
+          "width": 430,
+          "scrollWidth": 430,
+          "broken": []
+        },
+        {
+          "width": 768,
+          "scrollWidth": 768,
+          "broken": []
+        },
+        {
+          "width": 1024,
+          "scrollWidth": 1024,
+          "broken": []
+        },
+        {
+          "width": 1280,
+          "scrollWidth": 1280,
+          "broken": []
+        },
+        {
+          "width": 1440,
+          "scrollWidth": 1440,
+          "broken": []
+        },
+        {
+          "width": 1920,
+          "scrollWidth": 1920,
+          "broken": []
+        }
+      ],
+      "axe": []
+    },
+    {
+      "file": "case-study-healthcare-data-infrastructure.html",
+      "status": 200,
+      "viewports": [
+        {
+          "width": 320,
+          "scrollWidth": 320,
+          "broken": []
+        },
+        {
+          "width": 360,
+          "scrollWidth": 360,
+          "broken": []
+        },
+        {
+          "width": 375,
+          "scrollWidth": 375,
+          "broken": []
+        },
+        {
+          "width": 390,
+          "scrollWidth": 390,
+          "broken": []
+        },
+        {
+          "width": 430,
+          "scrollWidth": 430,
+          "broken": []
+        },
+        {
+          "width": 768,
+          "scrollWidth": 768,
+          "broken": []
+        },
+        {
+          "width": 1024,
+          "scrollWidth": 1024,
+          "broken": []
+        },
+        {
+          "width": 1280,
+          "scrollWidth": 1280,
+          "broken": []
+        },
+        {
+          "width": 1440,
+          "scrollWidth": 1440,
+          "broken": []
+        },
+        {
+          "width": 1920,
+          "scrollWidth": 1920,
+          "broken": []
+        }
+      ],
+      "axe": []
+    },
+    {
+      "file": "research-deepfake-detection.html",
+      "status": 200,
+      "viewports": [
+        {
+          "width": 320,
+          "scrollWidth": 320,
+          "broken": []
+        },
+        {
+          "width": 360,
+          "scrollWidth": 360,
+          "broken": []
+        },
+        {
+          "width": 375,
+          "scrollWidth": 375,
+          "broken": []
+        },
+        {
+          "width": 390,
+          "scrollWidth": 390,
+          "broken": []
+        },
+        {
+          "width": 430,
+          "scrollWidth": 430,
+          "broken": []
+        },
+        {
+          "width": 768,
+          "scrollWidth": 768,
+          "broken": []
+        },
+        {
+          "width": 1024,
+          "scrollWidth": 1024,
+          "broken": []
+        },
+        {
+          "width": 1280,
+          "scrollWidth": 1280,
+          "broken": []
+        },
+        {
+          "width": 1440,
+          "scrollWidth": 1440,
+          "broken": []
+        },
+        {
+          "width": 1920,
+          "scrollWidth": 1920,
+          "broken": []
+        }
+      ],
+      "axe": []
+    },
+    {
+      "file": "solutions.html",
+      "status": 200,
+      "viewports": [
+        {
+          "width": 320,
+          "scrollWidth": 320,
+          "broken": []
+        },
+        {
+          "width": 360,
+          "scrollWidth": 360,
+          "broken": []
+        },
+        {
+          "width": 375,
+          "scrollWidth": 375,
+          "broken": []
+        },
+        {
+          "width": 390,
+          "scrollWidth": 390,
+          "broken": []
+        },
+        {
+          "width": 430,
+          "scrollWidth": 430,
+          "broken": []
+        },
+        {
+          "width": 768,
+          "scrollWidth": 768,
+          "broken": []
+        },
+        {
+          "width": 1024,
+          "scrollWidth": 1024,
+          "broken": []
+        },
+        {
+          "width": 1280,
+          "scrollWidth": 1280,
+          "broken": []
+        },
+        {
+          "width": 1440,
+          "scrollWidth": 1440,
+          "broken": []
+        },
+        {
+          "width": 1920,
+          "scrollWidth": 1920,
+          "broken": []
+        }
+      ],
+      "axe": []
+    },
+    {
+      "file": "industries.html",
+      "status": 200,
+      "viewports": [
+        {
+          "width": 320,
+          "scrollWidth": 320,
+          "broken": []
+        },
+        {
+          "width": 360,
+          "scrollWidth": 360,
+          "broken": []
+        },
+        {
+          "width": 375,
+          "scrollWidth": 375,
+          "broken": []
+        },
+        {
+          "width": 390,
+          "scrollWidth": 390,
+          "broken": []
+        },
+        {
+          "width": 430,
+          "scrollWidth": 430,
+          "broken": []
+        },
+        {
+          "width": 768,
+          "scrollWidth": 768,
+          "broken": []
+        },
+        {
+          "width": 1024,
+          "scrollWidth": 1024,
+          "broken": []
+        },
+        {
+          "width": 1280,
+          "scrollWidth": 1280,
+          "broken": []
+        },
+        {
+          "width": 1440,
+          "scrollWidth": 1440,
+          "broken": []
+        },
+        {
+          "width": 1920,
+          "scrollWidth": 1920,
+          "broken": []
+        }
+      ],
+      "axe": []
+    },
+    {
+      "file": "contact.html",
+      "status": 200,
+      "viewports": [
+        {
+          "width": 320,
+          "scrollWidth": 320,
+          "broken": []
+        },
+        {
+          "width": 360,
+          "scrollWidth": 360,
+          "broken": []
+        },
+        {
+          "width": 375,
+          "scrollWidth": 375,
+          "broken": []
+        },
+        {
+          "width": 390,
+          "scrollWidth": 390,
+          "broken": []
+        },
+        {
+          "width": 430,
+          "scrollWidth": 430,
+          "broken": []
+        },
+        {
+          "width": 768,
+          "scrollWidth": 768,
+          "broken": []
+        },
+        {
+          "width": 1024,
+          "scrollWidth": 1024,
+          "broken": []
+        },
+        {
+          "width": 1280,
+          "scrollWidth": 1280,
+          "broken": []
+        },
+        {
+          "width": 1440,
+          "scrollWidth": 1440,
+          "broken": []
+        },
+        {
+          "width": 1920,
+          "scrollWidth": 1920,
+          "broken": []
+        }
+      ],
+      "axe": []
+    },
+    {
+      "file": "privacy.html",
+      "status": 200,
+      "viewports": [
+        {
+          "width": 320,
+          "scrollWidth": 320,
+          "broken": []
+        },
+        {
+          "width": 360,
+          "scrollWidth": 360,
+          "broken": []
+        },
+        {
+          "width": 375,
+          "scrollWidth": 375,
+          "broken": []
+        },
+        {
+          "width": 390,
+          "scrollWidth": 390,
+          "broken": []
+        },
+        {
+          "width": 430,
+          "scrollWidth": 430,
+          "broken": []
+        },
+        {
+          "width": 768,
+          "scrollWidth": 768,
+          "broken": []
+        },
+        {
+          "width": 1024,
+          "scrollWidth": 1024,
+          "broken": []
+        },
+        {
+          "width": 1280,
+          "scrollWidth": 1280,
+          "broken": []
+        },
+        {
+          "width": 1440,
+          "scrollWidth": 1440,
+          "broken": []
+        },
+        {
+          "width": 1920,
+          "scrollWidth": 1920,
+          "broken": []
+        }
+      ],
+      "axe": []
+    },
+    {
+      "file": "terms.html",
+      "status": 200,
+      "viewports": [
+        {
+          "width": 320,
+          "scrollWidth": 320,
+          "broken": []
+        },
+        {
+          "width": 360,
+          "scrollWidth": 360,
+          "broken": []
+        },
+        {
+          "width": 375,
+          "scrollWidth": 375,
+          "broken": []
+        },
+        {
+          "width": 390,
+          "scrollWidth": 390,
+          "broken": []
+        },
+        {
+          "width": 430,
+          "scrollWidth": 430,
+          "broken": []
+        },
+        {
+          "width": 768,
+          "scrollWidth": 768,
+          "broken": []
+        },
+        {
+          "width": 1024,
+          "scrollWidth": 1024,
+          "broken": []
+        },
+        {
+          "width": 1280,
+          "scrollWidth": 1280,
+          "broken": []
+        },
+        {
+          "width": 1440,
+          "scrollWidth": 1440,
+          "broken": []
+        },
+        {
+          "width": 1920,
+          "scrollWidth": 1920,
+          "broken": []
+        }
+      ],
+      "axe": []
+    },
+    {
+      "file": "404.html",
+      "status": 200,
+      "viewports": [
+        {
+          "width": 320,
+          "scrollWidth": 320,
+          "broken": []
+        },
+        {
+          "width": 360,
+          "scrollWidth": 360,
+          "broken": []
+        },
+        {
+          "width": 375,
+          "scrollWidth": 375,
+          "broken": []
+        },
+        {
+          "width": 390,
+          "scrollWidth": 390,
+          "broken": []
+        },
+        {
+          "width": 430,
+          "scrollWidth": 430,
+          "broken": []
+        },
+        {
+          "width": 768,
+          "scrollWidth": 768,
+          "broken": []
+        },
+        {
+          "width": 1024,
+          "scrollWidth": 1024,
+          "broken": []
+        },
+        {
+          "width": 1280,
+          "scrollWidth": 1280,
+          "broken": []
+        },
+        {
+          "width": 1440,
+          "scrollWidth": 1440,
+          "broken": []
+        },
+        {
+          "width": 1920,
+          "scrollWidth": 1920,
+          "broken": []
+        }
+      ],
+      "axe": []
+    }
+  ],
+  "flows": [
+    "service CTA preselection",
+    "case enquiry preselection",
+    "empty contact validation",
+    "contact success + separate auto-reply (mocked EmailJS; no delivery)",
+    "contact failed request preserves input (mocked)",
+    "assistant open / Escape / reopen",
+    "leadership / portfolio / scoped metrics / research / pricing grounding",
+    "Shift+Enter newline",
+    "model-output XSS rendered as inert text (mocked)",
+    "actual no-key PHP 503 fallback",
+    "quota 429 notice (mocked provider response)",
+    "session restoration",
+    "brief refuses missing consent",
+    "reviewed transcript and affirmative consent submitted (mocked mail)",
+    "actual disabled-mail 502 recovery",
+    "reset confirmation and cancellation",
+    "assistant viewport and landscape bounds",
+    "reduced motion"
+  ],
+  "issues": [],
+  "consoleErrors": [
+    "Failed to load resource: the server responded with a status of 500 (Internal Server Error)",
+    "Failed to load resource: the server responded with a status of 503 (Service Unavailable)",
+    "Failed to load resource: the server responded with a status of 429 (Too Many Requests)",
+    "Failed to load resource: the server responded with a status of 502 (Bad Gateway)"
+  ]
+}

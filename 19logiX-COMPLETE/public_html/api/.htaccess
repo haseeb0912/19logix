@@ -1,0 +1,8 @@
+Options -Indexes
+<FilesMatch "^(config\.php|common\.php|gemini-secret\.php|gemini-secret\.php\.example|site-knowledge\.json)$">
+  Require all denied
+</FilesMatch>
+<IfModule mod_headers.c>
+  Header always set Cache-Control "no-store"
+  Header always set X-Robots-Tag "noindex, nofollow, noarchive"
+</IfModule>

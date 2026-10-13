@@ -1,0 +1,307 @@
+[
+  {
+    "path": "New folder/.htaccess",
+    "bytes": 2495,
+    "sha256": "e217a4d01a9af2a70d9382e0599a65053fcaea3fda84791b043706054515a643"
+  },
+  {
+    "path": "New folder/19logiX_BASELINE_INVENTORY_2026-08-30.md",
+    "bytes": 7883,
+    "sha256": "61718faa3b13420af6dbda7397ced657656d0c9b8acec94600f10e0d1dd9d780"
+  },
+  {
+    "path": "New folder/19logiX_CHANGELOG_2026-08-30.md",
+    "bytes": 2293,
+    "sha256": "b6a239909f3441ec16dec2e523405f111d816d7bfc26e01305d35b0a27b61d5d"
+  },
+  {
+    "path": "New folder/19logiX_FINAL_FORENSIC_AUDIT_2026-08-30.md",
+    "bytes": 16010,
+    "sha256": "946f2860e98d207c879f06eb7faf231530a94a6b34cd4546575544f127c7d704"
+  },
+  {
+    "path": "New folder/404.html",
+    "bytes": 13871,
+    "sha256": "e35b011eeffe12c036e10366e169a13966044fa6df973dc9ef8198034189aaaa"
+  },
+  {
+    "path": "New folder/about.html",
+    "bytes": 32763,
+    "sha256": "530d6b32ed68672f4ccdbf16b809e28207b45ad8be668957918eae3c7dee0f60"
+  },
+  {
+    "path": "New folder/AI_2_0_CHANGELOG.md",
+    "bytes": 1310,
+    "sha256": "785abc05ea2189336cc22c9d54411e56efc479e0ed617a714bfc5d887860b425"
+  },
+  {
+    "path": "New folder/AI_DEPLOYMENT.md",
+    "bytes": 900,
+    "sha256": "8d7dd5ae32496bed91579197714debb272a7e5854d69f0eb5a045258646d883c"
+  },
+  {
+    "path": "New folder/AI_FINAL_DEPLOYMENT.md",
+    "bytes": 1164,
+    "sha256": "f4285fad02b169cff8aa1b25a14ca8ae5f68d7ae9a7857b81fb13bacd5e03d84"
+  },
+  {
+    "path": "New folder/AI_FREE_SETUP.md",
+    "bytes": 1111,
+    "sha256": "c72a3385b6845220902d065153e559382a619dcec18643d33a0e38d87a95c98b"
+  },
+  {
+    "path": "New folder/AI_SETUP.md",
+    "bytes": 838,
+    "sha256": "e2ac7a5ed6ad3cfbd355ff7d674004664d34282bb364e7574af0d53adaeff423"
+  },
+  {
+    "path": "New folder/AI_V3_DEPLOYMENT.md",
+    "bytes": 406,
+    "sha256": "7f6129d6be30b82757e5e0d885bba85e1dfdfe2a685c1acad0a4b945c62630df"
+  },
+  {
+    "path": "New folder/api/.htaccess",
+    "bytes": 276,
+    "sha256": "d63142e6d658d913d6c0932da3964a2f4d47ca9d27e64943509c65ca2bfc0779"
+  },
+  {
+    "path": "New folder/api/chat.php",
+    "bytes": 15813,
+    "sha256": "a127ad1947de9509ea3627171e5e89134b8ccb4bc314968747e4f5f01d1a0ea5"
+  },
+  {
+    "path": "New folder/api/config.php",
+    "bytes": 1153,
+    "sha256": "9938fe5b3222a1147c5ff0b3883b148a3fcccaa771fd0d03a85cb2c0f14064d9"
+  },
+  {
+    "path": "New folder/api/conversation-email.php",
+    "bytes": 8692,
+    "sha256": "28c6dc391c9775be6ea038386addd41b257a7179bf182e41da510381bd32a228"
+  },
+  {
+    "path": "New folder/api/gemini-secret.php.example",
+    "bytes": 196,
+    "sha256": "5ce2882b3545b062c6c41e7c8bb4fa46000f30a39076c211c288c31b0ee6f1dd"
+  },
+  {
+    "path": "New folder/api/README.md",
+    "bytes": 732,
+    "sha256": "addfdcd0825f7ffb7f07766077e32ca98f1bbdf1982600c836ac260fe715e1d3"
+  },
+  {
+    "path": "New folder/api/site-knowledge.json",
+    "bytes": 112074,
+    "sha256": "502d2a1df051b337b8f367886e4f7e8d5550ed863be04959f6f21ec8d0c3157c"
+  },
+  {
+    "path": "New folder/assets/css/ai-agent.css",
+    "bytes": 25139,
+    "sha256": "7adb80ebde8d6d04bf90df94322c455786043d93c3e8f11047b841e6222021b0"
+  },
+  {
+    "path": "New folder/assets/css/animations.css",
+    "bytes": 6279,
+    "sha256": "8705d4b3a32745f1fbf376854bdd57197b23cbe2d271df6e5ef8e011b023c00a"
+  },
+  {
+    "path": "New folder/assets/css/responsive.css",
+    "bytes": 35024,
+    "sha256": "ccad27905aac28093080a89be72007465f845adf938f859033d351666f73dd0f"
+  },
+  {
+    "path": "New folder/assets/css/style.css",
+    "bytes": 199044,
+    "sha256": "b74dbcdff40fcfc1396d26125428f041636e7697c54cd1a6f715faac20f7aaab"
+  },
+  {
+    "path": "New folder/assets/images/favicon/android-chrome-192x192.png",
+    "bytes": 9901,
+    "sha256": "9c10cb4dbc99f33d1c20310655e1da0942448abf8b3ccbfabcf8483b0c6c9159"
+  },
+  {
+    "path": "New folder/assets/images/favicon/android-chrome-512x512.png",
+    "bytes": 30163,
+    "sha256": "5c752d4c79c405d016b65d28aaa437d763c960fe35dfa90f99baf32992d74e97"
+  },
+  {
+    "path": "New folder/assets/images/favicon/apple-touch-icon.png",
+    "bytes": 9110,
+    "sha256": "4af67fd735223f3c1dc65c3512b809a5d2c10aeedad57b5b1b1683ee97d82c48"
+  },
+  {
+    "path": "New folder/assets/images/favicon/favicon-16x16.png",
+    "bytes": 528,
+    "sha256": "cb772ddd00397b6e5066961f544ae7005a5937a7ce749af2ba29cecec02d8f2d"
+  },
+  {
+    "path": "New folder/assets/images/favicon/favicon-32x32.png",
+    "bytes": 1061,
+    "sha256": "6c460e8a19dd8e80a7a9d2c64e8adfa01bb2865428024c6a1b302da6e4ee71e2"
+  },
+  {
+    "path": "New folder/assets/images/favicon/favicon-48x48.png",
+    "bytes": 1779,
+    "sha256": "e7574ae57c460941b772ff404e74d0291875f728e489e69efa9a6c4b28eb8bfb"
+  },
+  {
+    "path": "New folder/assets/images/favicon/favicon-96x96.png",
+    "bytes": 4236,
+    "sha256": "a31ead88d54e34f8b5c755cafe57a6b29aaaceb42f5cc544eaf72619e4c5a7c7"
+  },
+  {
+    "path": "New folder/assets/images/favicon/safari-pinned-tab.svg",
+    "bytes": 948,
+    "sha256": "d6adbdb42e45f37e9fe2d141dfbbf5753f279fc691b267bcc4753a2b3308dbb5"
+  },
+  {
+    "path": "New folder/assets/images/favicon/site.webmanifest",
+    "bytes": 486,
+    "sha256": "ee84e4450882247d32ab9393a41cbb87ddffd70a74dd02182f2a3acdbd642add"
+  },
+  {
+    "path": "New folder/assets/images/haseeb-mehar.webp",
+    "bytes": 72908,
+    "sha256": "4abd58ed1f07cb40fd3849b4a9d7e4fad9c57ce01b6da2ad4fbfbab4a5aa1b52"
+  },
+  {
+    "path": "New folder/assets/images/logo.png",
+    "bytes": 24154,
+    "sha256": "6db3d59846ae52cfb3442ae36cc2645a166f90b007545b0bdd5d97d613d4a8d3"
+  },
+  {
+    "path": "New folder/assets/images/og-image.jpg",
+    "bytes": 99001,
+    "sha256": "4d299e3e907bf161b97ab95b821995bd0dcb7bdd93ebcb995dd9c2f18505de13"
+  },
+  {
+    "path": "New folder/assets/images/og-image.png",
+    "bytes": 1475344,
+    "sha256": "3db3d08df03ba19cdd6b22a6112196ca94a536ec0d72d9229621ce4d68a1229b"
+  },
+  {
+    "path": "New folder/assets/js/ai-agent.js",
+    "bytes": 34742,
+    "sha256": "699383fe9e7ae36bccc883ee449ba75b708c40e42a57e402bebb7f58b89f05cb"
+  },
+  {
+    "path": "New folder/assets/js/ai-agent-config.js",
+    "bytes": 237,
+    "sha256": "3860259972afd69ba091549821eaf3ec8c7487ddc12b19e5131a76fc3f3e4360"
+  },
+  {
+    "path": "New folder/assets/js/main.js",
+    "bytes": 15278,
+    "sha256": "6bc05234248257353d6603a5ef4443367aa962fb5da9de721921185fda3f0729"
+  },
+  {
+    "path": "New folder/CHATBOT_3_1_1_AUDIT_REPORT.md",
+    "bytes": 1740,
+    "sha256": "84a3f4cb146519087f49e2dc366ba687b8e1883240c5426c980f73871c7172b7"
+  },
+  {
+    "path": "New folder/contact.html",
+    "bytes": 32179,
+    "sha256": "9a1c984d21303d31d620423305fbd53ff03e3f6d82ef1fb33ce05f21f09d644b"
+  },
+  {
+    "path": "New folder/DEPLOY_THIS_VERSION.md",
+    "bytes": 1914,
+    "sha256": "07d6f21e576afbae48da6829a8d205c183d091ed7e1c2be4c4ca3bd7d080ebe3"
+  },
+  {
+    "path": "New folder/favicon.ico",
+    "bytes": 5980,
+    "sha256": "1a2ca10e54c5544eb385284f2fe72a9a8d1376dac76bad1f4a577a704ddd93f4"
+  },
+  {
+    "path": "New folder/FINAL_FORENSIC_AUDIT.md",
+    "bytes": 4708,
+    "sha256": "373a0230c6bec73bbd34475fc521de4980009c1b56941a2823afc8ef1aff23a7"
+  },
+  {
+    "path": "New folder/FINAL_FORENSIC_AUDIT_2026-08-26.md",
+    "bytes": 3902,
+    "sha256": "cf3bf75e914bd248ea96ab8576bf020dcf0923f28f3a5a0dc06ae5e4c9fb3f96"
+  },
+  {
+    "path": "New folder/FINAL_ZERO_REGRESSION_AUDIT_2026-08-25.md",
+    "bytes": 3672,
+    "sha256": "8448d58b40a15261870c782f03f0df00efd2a4e08b1d7b6057ff61756756b52b"
+  },
+  {
+    "path": "New folder/HASEEB_ENTITY_SEO_REPORT.md",
+    "bytes": 2390,
+    "sha256": "4ceadc2a26ca88c0915933e4f6f4e37d592dda3e993fdb1ec2309a78679dc59e"
+  },
+  {
+    "path": "New folder/index.html",
+    "bytes": 61992,
+    "sha256": "57266d9b3dc75c0a36b24c99937aa457e30f294aa36c64744672937f5e80d16d"
+  },
+  {
+    "path": "New folder/industries.html",
+    "bytes": 25408,
+    "sha256": "7331bb4523975ecf83ffbf20d32193bbf556f9d824379af857bb6f85973fe43f"
+  },
+  {
+    "path": "New folder/llms.txt",
+    "bytes": 2606,
+    "sha256": "26696f192283b3ea514e6a83c9441b26588640628e12960b91a0f80e27ffdd26"
+  },
+  {
+    "path": "New folder/PERFORMANCE_README.md",
+    "bytes": 505,
+    "sha256": "74d47dcf685a213256cf09d6e1d41644d8ad046ac56212d49c306b179f67d45d"
+  },
+  {
+    "path": "New folder/portfolio.html",
+    "bytes": 26743,
+    "sha256": "ebce7452c4168d58b5b826a4f3421cae1ade778a39846024498d4e59b7617a20"
+  },
+  {
+    "path": "New folder/privacy.html",
+    "bytes": 28221,
+    "sha256": "8274b43002c5a90113296a83206ec619de47c7dc00327ca709616cfa0d30e8a0"
+  },
+  {
+    "path": "New folder/README.md",
+    "bytes": 1115,
+    "sha256": "f3b1585ab11354f8bd885442028d89d47bbd2df2bdece883a242946ba2ab8a03"
+  },
+  {
+    "path": "New folder/robots.txt",
+    "bytes": 149,
+    "sha256": "3b907c87a7fd2e8ffc57b0a8fccded4f8156f5bc9ff82c08dc6ff69a168e1907"
+  },
+  {
+    "path": "New folder/SEO_DEPLOYMENT_CHECKLIST.md",
+    "bytes": 751,
+    "sha256": "dc7f4eb8ddc196d3c4aeb9b1727cdff23eed8fa577027a1aa73e10798bb8e5ae"
+  },
+  {
+    "path": "New folder/services.html",
+    "bytes": 47112,
+    "sha256": "36c70a89f3d0d27e8a78f98679a37777aeeb455415c03fa03f2a713e0753bbcb"
+  },
+  {
+    "path": "New folder/sitemap.xml",
+    "bytes": 706,
+    "sha256": "840dc21a6f6ba13f6c1d2d3e09a538ae07f19828a076023a27a23aef98aecd38"
+  },
+  {
+    "path": "New folder/solutions.html",
+    "bytes": 24193,
+    "sha256": "8978b46865bf628298fe42c3574430f4672f7f621a9a996e8d311aa49a586a46"
+  },
+  {
+    "path": "New folder/terms.html",
+    "bytes": 27273,
+    "sha256": "82252688c89c97f51d9ef13dc494bbc34cb66e0e741d7e84fa465eb41d41d324"
+  },
+  {
+    "path": "New folder/USA_ADDRESS_UPDATE_REPORT_2026-08-26.md",
+    "bytes": 2259,
+    "sha256": "f8cdd5b04463b40e9360de390ec120c655378c19ba3dd9805f1fcc10f12f8900"
+  }
+]
